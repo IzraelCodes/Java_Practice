@@ -1,0 +1,14 @@
+# IntelliJ configuration
+.idea/
+*.iml
+
+# Compiled Java files
+out/
+*.class
+
+# Build folders
+target/
+build/
+
+# Windows files
+Thumbs.db
